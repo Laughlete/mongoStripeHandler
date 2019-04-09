@@ -1,0 +1,36 @@
+{
+  "name": "mongostripehandler",
+  "version": "1.0.0",
+  "description": "Saves/reads data from Mongo DB and makes necessary updates to the Stipe model.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "dependencies": {
+    "assert": "^1.4.1",
+    "aws-sdk": "^2.437.0",
+    "config": "^3.1.0",
+    "debug": "^4.1.1",
+    "joi": "^14.3.1",
+    "moment": "^2.24.0",
+    "mongoose": "^5.5.0",
+    "stripe": "^6.28.0"
+  },
+  "devDependencies": {
+    "mocha": "^6.1.2"
+  },
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Laughlete/mongoStripeHandler.git"
+  },
+  "author": "James Hales",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Laughlete/mongoStripeHandler/issues"
+  },
+  "homepage": "https://github.com/Laughlete/mongoStripeHandler#readme"
+}
