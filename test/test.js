@@ -9,37 +9,90 @@ let mongoStripeHandler;
 
 const testItem01 = {
     "categories" : [ 
-        "Fun"
+        "Sports"
     ],
-    "id" : "testID01",
-    "name" : "Test Shirt",
-    "descriptionShort" : "",
-    "descriptionLong" : "",
-    "price" : 1100,
+    "id" : "k3WMVo9Rm",
+    "name" : "test01",
+    "active": true,
+    "descriptionShort" : "Short description here face",
+    "descriptionLong" : "Product description here",
+    "price" : 400,
     "colors" : [ 
         {
             "color" : {
-                "key" : "#2B6CC4",
-                "value" : "#2B6CC4",
-                "text" : "Denim"
+                "key" : "#EFDECD",
+                "value" : "#EFDECD",
+                "text" : "Almond"
             },
             "sizeAmounts" : {
-                "xSmall" : "3",
-                "small" : "4",
-                "medium" : "5",
-                "large" : "6",
-                "xLarge" : "7"
+                "xSmall" : "4",
+                "small" : "5",
+                "medium" : "3",
+                "large" : "5",
+                "xLarge" : "4"
             },
             "croppedImages" : [ 
                 {
-                    "id" : "0FJMqPaaG",
-                    "itemID" : "6UPiuv2xj"
+                    "id" : "G7AuHBLTB",
+                    "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "3MZFvOhG2",
+                    "itemID" : "k3WMVo9Rm"
+                }
+            ]
+        }, 
+        {
+            "color" : {
+                "key" : "#ACE5EE",
+                "value" : "#ACE5EE",
+                "text" : "Blizzard Blue"
+            },
+            "sizeAmounts" : {
+                "xSmall" : "45",
+                "small" : "45",
+                "medium" : "345",
+                "large" : "34",
+                "xLarge" : "34"
+            },
+            "croppedImages" : [ 
+                {
+                    "id" : "jtWxRT1GS",
+                    "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "WLBbs2Wcn",
+                    "itemID" : "k3WMVo9Rm"
+                }
+            ]
+        }, 
+        {
+            "color" : {
+                "key" : "#FFAACC",
+                "value" : "#FFAACC",
+                "text" : "Carnation Pink"
+            },
+            "sizeAmounts" : {
+                "xSmall" : "44",
+                "small" : "33",
+                "medium" : "34",
+                "large" : "43",
+                "xLarge" : "332"
+            },
+            "croppedImages" : [ 
+                {
+                    "id" : "izJGH4PvS",
+                    "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "OsQxtAqei",
+                    "itemID" : "k3WMVo9Rm"
                 }
             ]
         }
     ],
     "cut" : "mensTankTop",
-};
+}
 
 describe('MongoStripeHandler', function() {
     describe('#constructor', function() {
