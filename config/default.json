@@ -11,5 +11,8 @@
     "stripe": {
 				"token": "pk_test_Nx10EtPATrMQXOlHWH0yX66C004JMmATdm",
 				"secret": "sk_test_SBaN8TWnjp1cMPqBE3NIgwWI00SMcEIirh"
+	},
+	"laughlete": {
+		"itemURLPrefix": "https://laughlete.com/products/item/"
 	}
 }
