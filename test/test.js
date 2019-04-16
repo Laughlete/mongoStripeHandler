@@ -9,10 +9,11 @@ let mongoStripeHandler;
 
 const testItem01 = {
     "categories" : [ 
-        "Sports"
+        "Sports", 
+        "Running"
     ],
     "id" : "k3WMVo9Rm",
-    "name" : "test01",
+    "name" : "test01ONE",
     "active": true,
     "descriptionShort" : "Short description here face",
     "descriptionLong" : "Product description here",
@@ -87,6 +88,38 @@ const testItem01 = {
                 {
                     "id" : "OsQxtAqei",
                     "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "i0qv8UF5A",
+                    "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "a37se7CPq",
+                    "itemID" : "k3WMVo9Rm"
+                }, 
+                {
+                    "id" : "CaJqSTWQF",
+                    "itemID" : "k3WMVo9Rm"
+                }
+            ]
+        },
+        {
+            "color" : {
+                "key" : "#FF7538",
+                "value" : "#FF7538",
+                "text" : "Orange"
+            },
+            "sizeAmounts" : {
+                "xSmall" : "5",
+                "small" : "5",
+                "medium" : "5",
+                "large" : "5",
+                "xLarge" : "5"
+            },
+            "croppedImages" : [ 
+                {
+                    "id" : "PVI34PIgZ",
+                    "itemID" : "k3WMVo9Rm"
                 }
             ]
         }
@@ -115,7 +148,7 @@ describe('MongoStripeHandler', function() {
 
         it('Should save an item to the DB and create it in Stripe', async function() {
             try{
-                await mongoStripeHandler.saveItem(testItem01);
+                return mongoStripeHandler.saveItemToDBAndStripe(testItem01);
             }catch(error){
                 debug('error saving item', error);
                 assert(false);
