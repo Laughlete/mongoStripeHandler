@@ -17,7 +17,8 @@
     "lodash": "^4.17.11",
     "moment": "^2.24.0",
     "mongoose": "^5.5.0",
-    "stripe": "^6.28.0"
+    "stripe": "^6.28.0",
+    "supports-color": "^6.1.0"
   },
   "devDependencies": {
     "mocha": "^6.1.2"

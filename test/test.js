@@ -14,35 +14,10 @@ const testItem01 = {
     ],
     "id" : "k3WMVo9Rm",
     "name" : "test01ONE",
-    "active": true,
     "descriptionShort" : "Short description here face",
     "descriptionLong" : "Product description here",
     "price" : 400,
     "colors" : [ 
-        {
-            "color" : {
-                "key" : "#EFDECD",
-                "value" : "#EFDECD",
-                "text" : "Almond"
-            },
-            "sizeAmounts" : {
-                "xSmall" : "4",
-                "small" : "5",
-                "medium" : "3",
-                "large" : "5",
-                "xLarge" : "4"
-            },
-            "croppedImages" : [ 
-                {
-                    "id" : "G7AuHBLTB",
-                    "itemID" : "k3WMVo9Rm"
-                }, 
-                {
-                    "id" : "3MZFvOhG2",
-                    "itemID" : "k3WMVo9Rm"
-                }
-            ]
-        }, 
         {
             "color" : {
                 "key" : "#ACE5EE",
@@ -69,42 +44,6 @@ const testItem01 = {
         }, 
         {
             "color" : {
-                "key" : "#FFAACC",
-                "value" : "#FFAACC",
-                "text" : "Carnation Pink"
-            },
-            "sizeAmounts" : {
-                "xSmall" : "44",
-                "small" : "33",
-                "medium" : "34",
-                "large" : "43",
-                "xLarge" : "332"
-            },
-            "croppedImages" : [ 
-                {
-                    "id" : "izJGH4PvS",
-                    "itemID" : "k3WMVo9Rm"
-                }, 
-                {
-                    "id" : "OsQxtAqei",
-                    "itemID" : "k3WMVo9Rm"
-                }, 
-                {
-                    "id" : "i0qv8UF5A",
-                    "itemID" : "k3WMVo9Rm"
-                }, 
-                {
-                    "id" : "a37se7CPq",
-                    "itemID" : "k3WMVo9Rm"
-                }, 
-                {
-                    "id" : "CaJqSTWQF",
-                    "itemID" : "k3WMVo9Rm"
-                }
-            ]
-        },
-        {
-            "color" : {
                 "key" : "#FF7538",
                 "value" : "#FF7538",
                 "text" : "Orange"
@@ -125,6 +64,8 @@ const testItem01 = {
         }
     ],
     "cut" : "mensTankTop",
+    "detailsCare" : {},
+    "active" : true
 }
 
 describe('MongoStripeHandler', function() {
