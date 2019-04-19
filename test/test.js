@@ -12,60 +12,62 @@ const testItem01 = {
         "Sports", 
         "Running"
     ],
-    "id" : "k3WMVo9Rm",
-    "name" : "test01ONE",
-    "descriptionShort" : "Short description here face",
-    "descriptionLong" : "Product description here",
-    "price" : 400,
+    "id" : "lnSOvapAN",
+    "name" : "test",
+    "active" : true,
+    "descriptionShort" : "A  Short Description",
+    "descriptionLong" : "Produc descrtionsadfsdf",
+    "price" : 4400,
     "colors" : [ 
         {
             "color" : {
-                "key" : "#ACE5EE",
-                "value" : "#ACE5EE",
-                "text" : "Blizzard Blue"
+                "key" : "#1F75FE",
+                "value" : "#1F75FE",
+                "text" : "Blue"
             },
             "sizeAmounts" : {
-                "xSmall" : "45",
-                "small" : "45",
-                "medium" : "345",
-                "large" : "34",
-                "xLarge" : "34"
+                "xSmall" : "5",
+                "small" : "6",
+                "medium" : "56",
+                "large" : "6",
+                "xLarge" : "4"
             },
             "croppedImages" : [ 
                 {
-                    "id" : "jtWxRT1GS",
-                    "itemID" : "k3WMVo9Rm"
+                    "id" : "jlQHrfCLg",
+                    "itemID" : "lnSOvapAN"
                 }, 
                 {
-                    "id" : "WLBbs2Wcn",
-                    "itemID" : "k3WMVo9Rm"
+                    "id" : "1e6PXBXIn",
+                    "itemID" : "lnSOvapAN"
                 }
             ]
         }, 
         {
             "color" : {
-                "key" : "#FF7538",
-                "value" : "#FF7538",
-                "text" : "Orange"
+                "key" : "#1CD3A2",
+                "value" : "#1CD3A2",
+                "text" : "Caribbean Green"
             },
             "sizeAmounts" : {
-                "xSmall" : "5",
+                "xSmall" : "4",
                 "small" : "5",
-                "medium" : "5",
+                "medium" : "4",
                 "large" : "5",
-                "xLarge" : "5"
+                "xLarge" : "4"
             },
             "croppedImages" : [ 
                 {
-                    "id" : "PVI34PIgZ",
-                    "itemID" : "k3WMVo9Rm"
+                    "id" : "OI5nF36FJ",
+                    "itemID" : "lnSOvapAN"
                 }
             ]
         }
     ],
     "cut" : "mensTankTop",
-    "detailsCare" : {},
-    "active" : true
+    "detailsCare" : {
+        "0" : "sdf"
+    },
 }
 
 describe('MongoStripeHandler', function() {
