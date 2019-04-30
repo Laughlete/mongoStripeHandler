@@ -12,61 +12,57 @@ const testItem01 = {
         "Sports", 
         "Running"
     ],
-    "id" : "lnSOvapAN",
-    "name" : "test",
+    "id" : "f2bN-Ft92",
+    "name" : "TestItem",
     "active" : true,
-    "descriptionShort" : "A  Short Description",
-    "descriptionLong" : "Produc descrtionsadfsdf",
-    "price" : 4400,
+    "descriptionShort" : "Short description",
+    "descriptionLong" : "Product description",
+    "price" : 6063,
     "colors" : [ 
         {
             "color" : {
-                "key" : "#1F75FE",
-                "value" : "#1F75FE",
-                "text" : "Blue"
+                "key" : "#A2A2D0",
+                "value" : "#A2A2D0",
+                "text" : "Blue Bell"
             },
             "sizeAmounts" : {
                 "xSmall" : "5",
-                "small" : "6",
-                "medium" : "56",
-                "large" : "6",
-                "xLarge" : "4"
+                "small" : "4",
+                "medium" : "3",
+                "large" : "3",
+                "xLarge" : "3"
             },
             "croppedImages" : [ 
                 {
-                    "id" : "jlQHrfCLg",
-                    "itemID" : "lnSOvapAN"
-                }, 
-                {
-                    "id" : "1e6PXBXIn",
-                    "itemID" : "lnSOvapAN"
+                    "id" : "bUjqZ1_uI",
+                    "itemID" : "f2bN-Ft92"
                 }
             ]
         }, 
         {
             "color" : {
-                "key" : "#1CD3A2",
-                "value" : "#1CD3A2",
-                "text" : "Caribbean Green"
+                "key" : "#BC5D58",
+                "value" : "#BC5D58",
+                "text" : "Chestnut"
             },
             "sizeAmounts" : {
-                "xSmall" : "4",
-                "small" : "5",
-                "medium" : "4",
-                "large" : "5",
-                "xLarge" : "4"
+                "xSmall" : "3",
+                "small" : "4",
+                "medium" : "5",
+                "large" : "100",
+                "xLarge" : "5"
             },
             "croppedImages" : [ 
                 {
-                    "id" : "OI5nF36FJ",
-                    "itemID" : "lnSOvapAN"
+                    "id" : "yZ0VNejpo",
+                    "itemID" : "f2bN-Ft92"
                 }
             ]
         }
     ],
     "cut" : "mensTankTop",
     "detailsCare" : {
-        "0" : "sdf"
+        "0" : "Love it dearly"
     },
 }
 
@@ -91,12 +87,21 @@ describe('MongoStripeHandler', function() {
 
         it('Should save an item to the DB and create it in Stripe', async function() {
             try{
-                return mongoStripeHandler.saveItemToDBAndStripe(testItem01);
+                return mongoStripeHandler.saveUpdateProduct(testItem01);
             }catch(error){
                 debug('error saving item', error);
                 assert(false);
             }
             
+        });
+
+        it('Should delete the above object that was just saved', async function() {
+            try{
+                return mongoStripeHandler.deleteDeactivateProduct(testItem01.id)
+            }catch(error){
+                debug('error deleting item', error);
+                assert(false);
+            }
         });
 
     });
