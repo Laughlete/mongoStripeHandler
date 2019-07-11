@@ -4,7 +4,8 @@ Saves/reads data from Mongo DB and makes necessary updates to the Stipe model.
 # Config
 The application's root folder must contain a folder `config` with default.json and production.json files which the contain the following
 object for their respective environments:
-```{
+```
+{
 	"db": {
 			"uri": [your mongo db connect string]
 	},
@@ -21,4 +22,5 @@ object for their respective environments:
 	"laughlete": {
 		"itemURLPrefix": [URL to items prefix]
 	}
-}```
+}
+```

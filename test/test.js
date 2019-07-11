@@ -104,6 +104,20 @@ describe('MongoStripeHandler', function() {
             }
         });
 
+        it('Should save an item to the DB again and create it in Stripe', async function() {
+            try{
+                return mongoStripeHandler.saveUpdateProduct(testItem01);
+            }catch(error){
+                debug('error saving item', error);
+                assert(false);
+            }
+            
+        });
+
+        it('Should make a purchase', async function() {
+            
+        });
+
     });
 
 });
