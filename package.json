@@ -21,7 +21,7 @@
     "supports-color": "^6.1.0"
   },
   "devDependencies": {
-    "mocha": "^6.1.2"
+    "mocha": "^6.1.4"
   },
   "scripts": {
     "test": "mocha"
