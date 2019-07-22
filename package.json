@@ -17,7 +17,7 @@
     "ioredis": "^4.11.2",
     "lodash": "^4.17.15",
     "moment": "^2.24.0",
-    "mongoose": "^5.5.0",
+    "mongoose": "^5.6.6",
     "redis": "^2.8.0",
     "stripe": "^6.28.0",
     "supports-color": "^6.1.0"
