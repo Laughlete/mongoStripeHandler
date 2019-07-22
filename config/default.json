@@ -14,5 +14,8 @@
 	},
 	"laughlete": {
 		"itemURLPrefix": "https://laughlete.com/products/item/"
+	},
+	"redis": {
+		"host": "localhost"
 	}
 }
