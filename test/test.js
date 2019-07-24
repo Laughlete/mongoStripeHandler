@@ -1,7 +1,7 @@
 'use strict';
 
 const assert = require('assert');
-const debug = require('debug')('mongoStripeHandler:test');
+const debug = require('debug')('laughlete:mongoStripeHandler:test');
 
 const MongoStripeHandler = require('../lib/mongoStripeHandler');
 
