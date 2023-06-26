@@ -15,7 +15,7 @@ object for their respective environments:
 			"region":"us-west-2",
 			"inventoryImageBucketURL": [URL to where your images are saved]
 	},
-    "stripe": {
+    	"stripe": {
 				"token": [stripeToken],
 				"secret": [stripeSecret]
 	},
