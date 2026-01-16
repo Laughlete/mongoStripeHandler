@@ -1,18 +1,15 @@
 {
-	"db": {
-			"uri": "mongodb+srv://zelda:wewantstheredhead@laughlete-7dwql.mongodb.net/laughlete"
-	},
-	"aws": {
-			"inventoryAccess": "AKIAIL56JMWMCJNJPUDQ",
-			"inventorySecret": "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",
-			"region":"us-west-2",
-			"inventoryImageBucketURL": "https://s3-us-west-2.amazonaws.com/render-inventory-images/"
-	},
-    "stripe": {
-				"token": "pk_test_Nx10EtPATrMQXOlHWH0yX66C004JMmATdm",
-				"secret": "sk_test_SBaN8TWnjp1cMPqBE3NIgwWI00SMcEIirh"
-	},
-	"laughlete": {
-		"itemURLPrefix": "https://laughlete.com/products/item/"
-	}
+  "db": {
+    "uri": "mongodb+srv://<DB_USER>:<DB_PASS>@<CLUSTER>/<DB_NAME>"
+  },
+  "aws": {
+    "inventoryAccess": "<AWS_ACCESS_KEY_ID>",
+    "inventorySecret": "<AWS_SECRET_ACCESS_KEY>",
+    "region": "us-west-2",
+    "inventoryImageBucketURL": "https://s3-us-west-2.amazonaws.com/render-inventory-images/"
+  },
+  "stripe": {
+    "token": "<STRIPE_PUBLISHABLE_KEY>",
+    "secret": "<STRIPE_SECRET_KEY>"
+  }
 }
